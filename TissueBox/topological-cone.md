@@ -31,33 +31,3 @@ $$
 $$
 
 Here $[x,t]$ denotes the equivalence class of $(x,t)$ in the quotient.
-
-## Application: extending a map over a ball
-
-Let $C$ be a topological space and let $f:S^2\to C$ be a continuous map. We show that $f$ extends continuously over $D^3$ if and only if $f$ is null-homotopic.
-
-Suppose that $f$ is null-homotopic. Then there is a continuous homotopy
-
-$$
-H:S^2\times[0,1]\longrightarrow C
-$$
-
-satisfying
-
-$$
-H(x,1)=f(x),\qquad H(x,0)=c_0
-$$
-
-for a fixed point $c_0\in C$. Since $H$ is constant on the equivalence class that is collapsed to the apex, the universal property of the quotient guarantees that $H$ descends to a continuous map
-
-$$
-F:CS^2\cong D^3\longrightarrow C.
-$$
-
-Conversely, given an extension $F$, we recover a null-homotopy by setting
-
-$$
-H(x,t)=F(tx).
-$$
-
-At $t=0$, this is the constant map with value $F(0)$, and at $t=1$, it is $f$. $\square$
