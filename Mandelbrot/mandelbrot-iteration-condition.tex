@@ -1,0 +1,74 @@
+\documentclass[11pt]{article}
+
+\usepackage{geometry}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{bbold}
+\usepackage{parskip}
+
+\geometry{noheadfoot}
+\setlength{\topskip}{0mm}
+
+\date{2014-07-25}
+\author{Geoffrey T. Falk}
+\title{Mandelbrot/Julia Iteration Condition}
+
+\begin{document}
+\pagenumbering{gobble}
+
+\maketitle
+
+\newtheorem*{theorem}{Theorem}
+
+\begin{theorem}
+Let \( f(z) = z^q + c \), where \( z, c \in \mathbb{C} \), \( q > 1 \).
+If \( |z| > \max\left(2^{1/(q-1)},\, |c|\right) \), then
+\( |f^n(z)| \rightarrow \infty \) as \( n \rightarrow \infty \).
+\end{theorem}
+
+\noindent\emph{Note.} For nonintegral \( q \), we use
+\( z^q = |z|^q e^{i q \operatorname{Arg} z} \), where
+\( \operatorname{Arg} z \in (-\pi,\pi] \) (and \( 0^q = 0 \)).
+This introduces a branch-cut discontinuity along the negative real axis,
+which does not affect the modulus estimates below.
+
+\begin{proof}
+Define a function
+\[
+\varepsilon(x) = \min\left(x^{q-1} - 2,\ 1 - \frac{|c|}{x}\right)
+\]
+\( \varepsilon \) is a nondecreasing function of \( x \), and \( \varepsilon(|z|) > 0 \).
+We show that there is a constant \( k \) (independent of \( n \)) such that
+\( |f^n(z)| > |z| + n k \) for all \( n \in \mathbb{N} \). In the case \( n = 1 \),
+\begin{equation} \label{eq:e1}
+\begin{aligned}
+|f(z)| &= \left| z^q + c \right| = |z| \left| z^{q-1} + \frac{c}{z} \right| \\
+&\geq |z| \left( |z|^{q-1} - {\left|\frac{c}{z}\right|} \right) \text{ by triangle inequality} \\
+&\geq |z| \left( \left(2 + \varepsilon(|z|) \right) - \left(1 - \varepsilon(|z|)\right) \right)
+ \text{ by definition of \( \varepsilon \)} \\
+&= |z| \left(1 + 2 \varepsilon(|z|) \right) \\
+&= |z| + 2 |z| \varepsilon(|z|) \\
+&> |z| + 2 \cdot 2^{{1/(q-1)}} \varepsilon(|z|) \text{ by our initial assumption about } |z| \\
+&= |z| + 2^{1 + {1/(q-1)}} \varepsilon(|z|).
+\end{aligned}
+\end{equation}
+
+Let \( k = 2^{1 + {1/(q-1)}} \varepsilon(|z|) > 0 \), so \( |f(z)| > |z| + k \).
+\parskip 6pt
+
+For the next step, assume the inductive hypothesis \( |f^n(z)| > |z| + n k \).
+
+Applying \eqref{eq:e1}, this time to \( |f^n(z)| \),
+\begin{equation} \label{eq:e2}
+\begin{aligned}
+\left|f^{n+1}(z)\right| 
+&> \left|f^n(z)\right| +  2^{1 + {1/(q-1)}} \varepsilon\left( \left|f^n(z)\right| \right) \\
+&\geq \left|f^n(z)\right| + 2^{1 + {1/(q-1)}} \varepsilon(|z|) \text{ since \( \varepsilon \) nondecreasing} \\
+&= \left|f^n(z)\right| + k \\
+&> |z| + (n+1)k \text{ by inductive hypothesis.}
+\end{aligned}
+\end{equation}
+\end{proof}
+
+\end{document}
