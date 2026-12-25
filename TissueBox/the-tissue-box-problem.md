@@ -1,6 +1,6 @@
 # The Tissue Box
 
-[!Mathematician's study](study.png)
+![Mathematician's study](study.png)
 
 ## 1. Motivation
 
