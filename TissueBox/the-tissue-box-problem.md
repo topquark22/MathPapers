@@ -38,7 +38,7 @@ such that $F|_{S^2}=f$.
 
 **Proposition.** A continuous map $f:S^2\to C$ extends to $D^3$ if and only if $f$ is null-homotopic.
 
-**Proof.** The closed 3-ball is homeomorphic to the cone on the 2-sphere:
+**Proof.** The closed 3-ball is homeomorphic to the [cone](topological-cone.md) on the 2-sphere:
 
 $$
 D^3\cong CS^2.
