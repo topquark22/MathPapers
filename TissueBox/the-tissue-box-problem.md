@@ -1,6 +1,6 @@
-# The Tissue Box Problem
+# The Tissue Box
 
-*An observation on colour spaces and homotopy groups*
+[!Mathematician's study](study.png)
 
 ## 1. Motivation
 
