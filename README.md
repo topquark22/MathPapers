@@ -2,3 +2,4 @@
 
 - [Mandelbrot iteration condition](Mandelbrot/README.md)
 - [The Tissue Box](TissueBox/README.md)
+- [Thirteen Pirates](13pirates/README.md)
