@@ -4,4 +4,4 @@ Here we present a proof of the condition needed to show when points of $\mathbb{
 
 - [The paper (PDF)](mandelbrot-iteration-condition.pdf)
 - [TeX source](mandelbrot-iteration-condition.tex)
-- [LEAN proof](MandelbrotEscape.lean)
+- [Lean proof](MandelbrotEscape.lean)
