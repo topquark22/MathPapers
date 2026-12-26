@@ -78,7 +78,7 @@ $$
 Since $\mathbb R^3\setminus\{0\}$ deformation retracts onto $S^2$ via $v\mapsto\hat{v}$,
 
 $$
-\pi_2(C')\cong\pi_2(S^2)=\mathbb Z.
+\pi_2(C')\cong\pi_2(S^2)\cong\mathbb Z.
 $$
 
 Consider the natural inclusion
